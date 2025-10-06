@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "599755374037",
+    "project_id": "tasktwo-1889b",
+    "storage_bucket": "tasktwo-1889b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599755374037:android:14741d51fe8ed68195515c",
+        "android_client_info": {
+          "package_name": "com.example.revnger"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "599755374037-2ufpklq378tkrddssncv93el7ur3umuq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.revnger",
+            "certificate_hash": "ed76cf26cb30acd3b4920a69acb46b6f785cb7ed"
+          }
+        },
+        {
+          "client_id": "599755374037-6avt11plrupk3g8a1gq4srl2n9dpdd56.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAolA5Hb2Ax2BPURpnz2rvNUBiH1H3PtLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "599755374037-6avt11plrupk3g8a1gq4srl2n9dpdd56.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "599755374037-4eppjdulemgp94dctqdgmm4358so8mfa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.revnger"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
